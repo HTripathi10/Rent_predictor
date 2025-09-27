@@ -1,0 +1,11 @@
+# Core
+streamlit
+pandas
+plotly
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Snowflake
+snowflake-snowpark-python
